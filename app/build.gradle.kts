@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace = "com.olivierloukombo.rxjava"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.olivierloukombo.rxjava"
         minSdk = 24
-        targetSdk = 35
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 
@@ -56,4 +56,10 @@ dependencies {
     androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
+
+    implementation (libs.rxandroid)
+    // Because RxAndroid releases are few and far between, it is recommended you also
+    // explicitly depend on RxJava's latest version for bug fixes and new features.
+    // (see https://github.com/ReactiveX/RxJava/releases for latest 3.x.x version)
+    implementation (libs.rxjava)
 }
